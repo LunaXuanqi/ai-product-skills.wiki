@@ -19,8 +19,14 @@
 
 **1. 作为 Claude Code skill 使用**
 
+先克隆仓库，再复制到 Claude Code skills 目录：
+
 ```bash
-# 复制到 Claude Code skills 目录
+# 1. 克隆仓库
+git clone https://github.com/LunaXuanqi/ai-product-skills.git
+cd ai-product-skills
+
+# 2. 复制到 Claude Code skills 目录
 cp -r product-methodology ~/.claude/skills/
 cp -r intern-experience ~/.claude/skills/
 ```
