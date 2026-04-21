@@ -31,7 +31,17 @@ cp -r product-methodology ~/.claude/skills/
 cp -r intern-experience ~/.claude/skills/
 ```
 
-**2. 作为方法论文档阅读**
+**2. 接入飞书 / QQ 机器人使用**
+
+将 skill 文件放入 [Nanobot](https://github.com/pinkpixel-dev/nanobot) 等 AI agent 平台的 workspace/skills 目录，即可通过飞书或 QQ 机器人调用。适合直接在聊天中提取云文档和本地文件信息。
+
+```bash
+# 示例：复制到 Nanobot workspace
+cp -r product-methodology ~/.nanobot/workspace/skills/
+cp -r intern-experience ~/.nanobot/workspace/skills/
+```
+
+**3. 作为方法论文档阅读**
 
 直接浏览本 Wiki 各页面，按需取用。
 
